@@ -12,7 +12,7 @@ export default function ChooranamPage() {
     name: 'Chooranam',
     category: 'Herbal Powder Formulation',
     image: '/images/products/chooranam.jpg',
-    description: 'Premium herbal powder formulation crafted for holistic wellness and energy support.',
+    description: 'Premium herbal powder formulation prepared for holistic wellness and energy support.',
     longDescription: 'Chooranam is a traditional Siddha herbal powder formulation prepared with carefully selected ingredients to support overall wellness. Prepared according to ancient Siddha protocols without any preservatives or additives, this formulation provides natural support for energy, vitality, and general health maintenance.',
     fullDetails: 'Our Chooranam is a masterpiece of traditional Siddha medicine preparation. Each batch is carefully formulated by our team of qualified Siddha doctors using time-tested methods and authentic ingredients sourced from trusted suppliers. The powder is meticulously ground to the perfect consistency to ensure maximum efficacy and ease of use.',
     ingredients: [

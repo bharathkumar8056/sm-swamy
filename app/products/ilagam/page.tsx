@@ -11,10 +11,10 @@ export default function IlagamPage() {
   const product = {
     name: 'Ilagam',
     category: 'Liquid Medicine Preparation',
-    image: '/images/products/ilagam.jpg',
+    image: '/images/products/ilagam1.jpg',
     description: 'Traditional liquid medicine formula designed for comprehensive health support and body balance.',
     longDescription: 'Ilagam is a potent liquid medicine formulation that has been used in Siddha medicine for generations. This traditional preparation combines multiple medicinal herbs and natural ingredients to provide comprehensive health support and maintain body balance.',
-    fullDetails: 'Our Ilagam is a carefully crafted liquid formulation that represents the pinnacle of traditional Siddha medicine expertise. Every batch is prepared under strict quality control by our team of certified Siddha doctors. The unique blend of medicinal herbs is extracted using traditional methods to preserve the potency and efficacy of the ingredients.',
+    fullDetails: 'Our Ilagam is a carefully prepared liquid formulation that represents the pinnacle of traditional Siddha medicine expertise. Every batch is prepared under strict quality control by our team of certified Siddha doctors. The unique blend of medicinal herbs is extracted using traditional methods to preserve the potency and efficacy of the ingredients.',
     ingredients: [
       'Medicinal Herb Extracts',
       'Traditional Siddha Formulation',

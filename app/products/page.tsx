@@ -17,7 +17,7 @@ export default function ProductsPage() {
     {
       name: 'Ilagam',
       slug: 'ilagam',
-      image: '/images/products/ilagam.jpg',
+      image: '/images/products/ilagam1.jpg',
       description: 'Traditional liquid medicine preparation. A potent formulation using time-tested ingredients.',
       benefits: ['Respiratory Health', 'Body Balance', 'Traditional Care', 'Fast Acting'],
     },
@@ -48,7 +48,7 @@ export default function ProductsPage() {
               Our Premium Products
             </h1>
             <p className="text-lg text-primary-foreground/90 max-w-2xl">
-              Carefully crafted Siddha medicines prepared by qualified doctors using traditional formulations.
+              Carefully prepared Siddha medicines by qualified doctors using traditional formulations.
             </p>
           </div>
         </section>

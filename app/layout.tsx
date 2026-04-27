@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: '--font-geist-mono'
 export const metadata: Metadata = {
   title: 'S.M.SWAMYS - Premium Siddha Medicines Since 1940',
   description: '100% Herbal Siddha medicines prepared by qualified doctors. Traditional formulations with modern quality standards.',
-  generator: 'v0.app',
+  generator: 'BKB Incorporation',
 }
 
 export const viewport: Viewport = {

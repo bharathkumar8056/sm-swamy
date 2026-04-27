@@ -17,7 +17,7 @@ export default function Home() {
       name: 'Ilagam',
       description: 'Traditional liquid medicine preparation',
       slug: 'ilagam',
-      image: '/images/products/ilagam.jpg',
+      image: '/images/products/ilagam1.jpg',
     },
     {
       name: 'Thylam',
@@ -59,7 +59,7 @@ export default function Home() {
                     100% Herbal Products Only
                   </p>
                   <p className="text-lg text-foreground/70 leading-relaxed">
-                    Prepared with care, drawing from decades of expertise and traditional knowledge. Each product is meticulously crafted according to established protocols, without preservatives or adulterants.
+                    Prepared with care, drawing from decades of expertise and traditional knowledge. Each product is meticulously prepared according to established protocols, without preservatives or adulterants.
                   </p>
                 </div>
 
@@ -166,7 +166,7 @@ export default function Home() {
                 Our Products
               </h2>
               <p className="text-lg text-foreground/70">
-                Carefully crafted formulations for wellness and healing
+                Carefully prepared formulations for wellness and healing
               </p>
             </div>
 
